@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: jwtlogin
+  datasource:
+    url: jdbc:mysql://localhost:3306/jwtlogin
+    username: root
+    password: Nithin@8179
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+jwt:
+  secret-key: 8tby9hAUKJVhFfgsl+H6Ng/qIJFcIMU20p8uOIxFWAE=
