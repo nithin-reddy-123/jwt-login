@@ -1,10 +1,7 @@
 package dev.thumnithin.jwtlogin.entity;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 import lombok.Data;
 
 @Entity
@@ -18,6 +15,8 @@ public class User {
     private String emailId;
     @JsonIgnore
     private String password;
+    @Enumerated(EnumType.STRING)
+    private Role role;
 
     public Long getUserId() {
         return userId;
@@ -57,5 +56,13 @@ public class User {
 
     public void setPassword(String password) {
         this.password = password;
+    }
+
+    public Role getRole() {
+        return role;
+    }
+
+    public void setRole(Role role) {
+        this.role = role;
     }
 }
